@@ -1,6 +1,10 @@
 # Services Monorepo
 
+[![CI](https://github.com/elarfaoui-ala/services/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/elarfaoui-ala/services/actions/workflows/ci.yml)
+
 A microservices platform composed of four modules — **Auth**, **Notifications**, **Dashboard** and **AI** — fronted by an **nginx API gateway**, shared infrastructure (**PostgreSQL**, **Redis**) and an observability stack (**Prometheus**, **Grafana**, **Alertmanager**).
+
+> Reference architecture: the stack runs locally with Docker Compose and is not deployed to a public host. There is no live demo URL.
 
 ## Architecture
 
